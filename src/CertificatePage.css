@@ -1,0 +1,163 @@
+/* CertificatePage.css */
+body {
+  margin: 0;
+  background-color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.certificate-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: 40px auto;
+  border-radius: 6px;
+  padding: 20px;
+  color: #000;
+}
+
+.certificate-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.logo-section {
+  flex: 0 0 auto;
+}
+
+.company-logo {
+  height: 50px;
+  margin-right: 20px;
+}
+
+.company-info {
+  flex: 1;
+}
+
+.company-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.company-address {
+  margin-top: 5px;
+  color: #222;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.certificate-body {
+  background-color: #fff;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.left-box {
+  width: 40%;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+}
+
+.candidate-name {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.detail-field {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.detail-field label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.detail-field input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  background-color: #f7f7f7;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #333;
+}
+
+.right-box {
+  width: 60%;
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-title i {
+  margin-right: 6px;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table td {
+  padding: 6px 4px;
+  font-size: 14px;
+}
+
+.info-table .label {
+  font-weight: 600;
+  color: #333;
+  width: 150px;
+}
+
+.info-table .colon {
+  width: 10px;
+}
+
+.certificate-description {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #000;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  padding-left: 10px;
+  max-width: 90%;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+  .left-box,
+  .right-box {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ddd;
+  }
+  .certificate-description {
+    font-size: 13px;
+  }
+}
